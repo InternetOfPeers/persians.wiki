@@ -9,7 +9,7 @@ Battle smart contract is a platform/ecosystem for gaming built on top of a decen
 ### Where do I begin ?
 
 You have to be an early investor of one of this armies to have the warrior token. Otherwise you could buy the warrior token on the exchange.
-1. **Persians**: ICO is now over, you coud by Persian warrior on the exchange when they will be relased. [**the supply is only 300000 warrior**](https://github.com/Neurone/persians/blob/master/README_Persian.md)
+1. **Persians**: ICO is now over, you coud by Persian warrior on the exchange when they will be relased. **the supply is only 300000 warrior**
 
 ### When the Battle Smart Contract will be released ?
 
