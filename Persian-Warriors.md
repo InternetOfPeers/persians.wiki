@@ -18,6 +18,7 @@ The Persian army engaged in the [**Battle of Thermopylae**](https://en.wikipedia
 - Total token supply: 300000 PRS
 - Decimals: 18
 - Smart Contract Address: `0x163733bcc28dbf26B41a8CfA83e369b5B3af741b`
+- Etherscan Link: https://etherscan.io/address/0x163733bcc28dbf26b41a8cfa83e369b5b3af741b
 ### Contribute from any “Full” wallet:
 *This includes any wallet not using a smart-contract to store your balance. We've tested smart contract functions with Geth, Solidity, and MyEtherWallet. For any other wallet type, please either verify if it's using a smart-contract to handle your transactions/balance, OR to play it sade, use the "Execute a function" instructions below, and execute the "contribute" function to participate.*
 
