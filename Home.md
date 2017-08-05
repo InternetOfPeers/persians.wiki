@@ -5,11 +5,13 @@ Battle smart contract is a platform/ecosystem for gaming built on top of a decen
 ### Since now we developed this type of warriors tokens
 
 1. **Persians**: this Token was created in memory of the 300000 Persian Soldiers that fight against the Spartans army in [**Battle of Thermopylae**](https://en.wikipedia.org/wiki/Battle_of_Thermopylae#Persian_army)
+2. **Immortals**: represent the special force of Persian army, they will join the fight against the Athenians army supporting the Persians
 
 ### Where do I begin ?
 
 You have to be an early investor of one of this armies to have the warrior token. Otherwise you could buy the warrior token on the exchange.
 1. **Persians**: ICO is now over, you coud by Persian warrior on the exchange when they will be relased. **the supply is only 300000 warrior**
+1. **Immortals**: ICO is open, you coud by Immortal warrior by send ETH to the smart contract address, the token will be sent back to your wallet immediatly. **the supply is only 100 warrior**
 
 ### When the Battle Smart Contract will be released ?
 
